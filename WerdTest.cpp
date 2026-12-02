@@ -19,3 +19,9 @@ TEST(WerdTest, smoke_test) {
   Werd game("Secret");
   ASSERT_EQ( true, game.guess("Secret") );
 }
+
+TEST(WerdTest, secret_int){
+	Werd game (2735);
+	ASSERT_EQ(true, game.guess("secret"));
+}
+
