@@ -20,8 +20,11 @@ TEST(WerdTest, smoke_test) {
   ASSERT_EQ( true, game.guess("Secret") );
 }
 
-TEST(WerdTest, secret_int){
-	ASSERT_EQ(false, Werd game (2735));
-	ASSERT_EQ(false, game.guess("secret"));
+TEST(WerdTest, wrong_guess_dst_1){
+	Werd game ("Secret");
+	string input = "tecret";
+	ASSERT_EQ(false, game.guess(input));
+	ASSERT_EQ(true, m_guesses == 1);
+	ASSERT_EQ(true, game.distance(input) == 1)
 }
 
