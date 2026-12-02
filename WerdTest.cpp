@@ -21,7 +21,7 @@ TEST(WerdTest, smoke_test) {
 }
 
 TEST(WerdTest, secret_int){
-	Werd game (2735);
+	ASSERT_EQ(false, Werd game (2735));
 	ASSERT_EQ(false, game.guess("secret"));
 }
 
